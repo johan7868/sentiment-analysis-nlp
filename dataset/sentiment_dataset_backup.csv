@@ -1,0 +1,31 @@
+text,sentiment
+"I love this product",positive
+"This is amazing",positive
+"I am very happy",positive
+"Excellent quality",positive
+"I really like this",positive
+"Wonderful experience",positive
+"This is fantastic",positive
+"Very useful product",positive
+"I am satisfied",positive
+"Best product ever",positive
+"I hate this product",negative
+"This is very bad",negative
+"I am disappointed",negative
+"Terrible quality",negative
+"I really dislike this",negative
+"Worst experience",negative
+"Very poor product",negative
+"Complete waste of money",negative
+"I am unhappy",negative
+"Not good at all",negative
+"The product is okay",neutral
+"It is average",neutral
+"Nothing special",neutral
+"Normal experience",neutral
+"It works as expected",neutral
+"The product is ordinary",neutral
+"Not bad, not good",neutral
+"Quality is acceptable",neutral
+"I have mixed feelings",neutral
+"It is neither good nor bad",neutral

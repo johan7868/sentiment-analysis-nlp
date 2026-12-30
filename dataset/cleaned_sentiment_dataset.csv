@@ -1,0 +1,31 @@
+text,sentiment,cleaned_text
+I love this product,positive,i love this product
+This is amazing,positive,this is amazing
+I am very happy,positive,i am very happy
+Excellent quality,positive,excellent quality
+I really like this,positive,i really like this
+Wonderful experience,positive,wonderful experience
+This is fantastic,positive,this is fantastic
+Very useful product,positive,very useful product
+I am satisfied,positive,i am satisfied
+Best product ever,positive,best product ever
+I hate this product,negative,i hate this product
+This is very bad,negative,this is very bad
+I am disappointed,negative,i am disappointed
+Terrible quality,negative,terrible quality
+I really dislike this,negative,i really dislike this
+Worst experience,negative,worst experience
+Very poor product,negative,very poor product
+Complete waste of money,negative,complete waste of money
+I am unhappy,negative,i am unhappy
+Not good at all,negative,not good at all
+The product is okay,neutral,the product is okay
+It is average,neutral,it is average
+Nothing special,neutral,nothing special
+Normal experience,neutral,normal experience
+It works as expected,neutral,it works as expected
+The product is ordinary,neutral,the product is ordinary
+"Not bad, not good",neutral,not bad not good
+Quality is acceptable,neutral,quality is acceptable
+I have mixed feelings,neutral,i have mixed feelings
+It is neither good nor bad,neutral,it is neither good nor bad
